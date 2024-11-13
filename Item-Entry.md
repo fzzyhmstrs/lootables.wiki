@@ -45,7 +45,7 @@ Inline item definition. Count 1, no components
 ```json
 {
   "id": "minecraft:iron_ingot",
-  "count": 4
+  "count": 4,
   "components": {
     "minecraft:custom_name": "Bog Iron"           
   }
