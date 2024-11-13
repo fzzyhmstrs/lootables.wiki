@@ -24,11 +24,11 @@ Current reward types include:
 
 ## Choices and Rolls
 ### Table Layout
-Lootables Tables work differently then vanilla ones when it comes to rolling and choosing the loot. Vanilla loot tables supply all of the loot defined within them on every roll. As such:
+Lootable Tables work differently then vanilla ones when it comes to rolling and choosing the loot. Vanilla loot tables supply all of the loot defined within them on every roll. As such:
 * They rely on loot conditions to determine when items shouldn't be supplied every time.
 * They often include a lot of "filler" and "junk" loot that most players don't want, but adds to the "luck factor"
 
-Lootable Tables are built around the concept of providing choices. A Lootables table will often have more pools than a loot table might, and will have more diverse pools to add interest. A Lootables table might have:
+Lootable Tables are built around the concept of providing choices. A Lootable table will often have more pools than a loot table might, and will have more diverse pools to add interest. A Lootable table might have:
 * A few common and uncommon pools
 * A couple rare pools
 * 1 legendary or epic pool with the "jackpot" loot every player is hunting for.
@@ -38,7 +38,7 @@ All told, a single table could easily have anywhere from 15 to 25+ individual po
 ### Pool Composition
 That *one* roll might be equivalent to the reward from an entire vanilla loot table in terms of player value. A pool can even be balanced to be much more valuable than a typical loot pool or table; you can limit how many times the player can acquire that loot (only once ever? 3 max times? etc.). A super-rare pool only available once will be a truly legendary drop!
 
-Each pool in a table should stand on its own as a potentially useful option. Lootables pools are competing for player attention rather than filling out a chest.
+Each pool in a table should stand on its own as a potentially useful option. Lootable pools are competing for player attention rather than filling out a chest.
 * You don't need "junk" pools that roll sand, rotten flesh, etc. (unless inclusion is purposeful to your design).
 * Instead, the `common` pools in your tables can be a simple material resource or low level player reward
   * An iron ingot or two.
@@ -57,5 +57,5 @@ Each pool in a table should stand on its own as a potentially useful option. Loo
   * "Infinite" status effect buff.
   * Unlock a progression gate via advancement reward.
 
-Again, you aren't trying to fill out a chest. Lootables tables don't really work for that anyways. You are offering a collection of unique choices with varying qualities that are competing for limited player choice.
-* If it is useful, think of your table more like a *__Magic: the Gathering__* set than a Minecraft loot table. Each roll is like opening a pack. Of course, MTG does include "filler", but it's rare that any card is outright *useless*.
+Again, you aren't trying to fill out a chest. Lootable tables don't really work for that anyways. You are offering a collection of unique choices with varying qualities that are competing for limited player choice.
+* If it is useful, think of your table more like a *__Magic: the Gathering__* set than a Minecraft loot table. Each roll is like opening a pack. Each pack has an assortment of common, uncommon, rare, and mythic rare cards to choose from. Of course, MTG does include "filler", but it's rare that any card is outright *useless*.
