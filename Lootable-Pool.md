@@ -12,6 +12,8 @@ To create a standalone Lootables Pool, create a json file in a `lootable_pools` 
 
 The ID of the pool will be `mod_id:your_pool`, including any subfolders you may create inside `lootable_pools`
 
+⚠️ This ID MUST be unique to the pool.
+
 A pool defined this way will be shared between any table that references it. If you set a maximum number of uses, that maximum will be counted across all tables collectively, not separately. As such, this is best used for lower tier rewards that you are offering in many places.
 
 ### JSON Definition
