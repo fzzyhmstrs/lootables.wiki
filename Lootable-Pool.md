@@ -29,13 +29,14 @@ A pool defined this way will be shared between any table that references it. If 
 <td>
 
 ```json
-"modid:your_pool"
+"modid:your_pool"        
 ```
 
 </td>
 <td>
 Required (inline), Not Required(standalone)<br><br>
-Inline definition only. Unique to the pool. For a standalone pool, the resource location of the pool file will be used (see above)
+Inline definition only. For a standalone pool, the resource location of the pool file will be used (see above)<br><br>
+⚠️ MUST be unique to the pool. If you are trying to reuse a pool, define it in a file separately and reference it with its resource location.
 </td>
 </tr>
 
