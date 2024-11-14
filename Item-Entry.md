@@ -28,7 +28,7 @@ Rolls a single predefined item. Includes whatever quantity, components, etc., wi
 <td>
 
 ```json
-"minecraft:iron_ingot"
+"minecraft:iron_ingot"         
 ```
 
 </td>
