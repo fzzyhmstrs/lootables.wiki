@@ -122,7 +122,8 @@ The text description of the pool seen in the choice tile. This should be succinc
 </td>
 <td>
 Optional, Defaults to the weight of the chosen rarity (see above)<br><br>
-If defined this will override the default rarity carried by the chosen rarity. Use this with caution, the default weights have been carefully selected and the examples in this wiki cover best practices considering the default weights.
+If defined this will override the default rarity carried by the chosen rarity. Use this with caution, the default weights have been carefully selected and the examples in this wiki cover best practices considering the default weights.<br><br>
+⚠️ NOTE: You can also override weights at the table-level. If you want to change the weights for every pool of certain rarities, consider that. This pool-level weight will take precedence over any other weight.
 </td>
 </tr>
 
