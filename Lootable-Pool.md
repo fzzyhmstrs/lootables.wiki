@@ -8,7 +8,7 @@ If you don't need to reference a pool in multiple places, this is a good choice.
 ### Defining Separately
 To create a standalone Lootables Pool, create a json file in a `lootable_pools` directory in any data namespace folder.
 
-`data/[mod_id]/lootable_pools/[your_pool].json`
+`data/[mod_id]/lootable_pool/[your_pool].json`
 
 The ID of the pool will be `mod_id:your_pool`, including any subfolders you may create inside `lootable_pools`
 
