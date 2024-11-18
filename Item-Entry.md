@@ -85,7 +85,7 @@ false
 
 <tr>
 <td><code>"count"</code></td>
-<td>Integer, Float, or Object</td>
+<td>Integer, Float, or Object, 1 to 99</td>
 <td>
 
 [[Lootable Number]]

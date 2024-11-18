@@ -1,9 +1,14 @@
 Welcome to the Lootables wiki! Lootables is a Loot API that aims to provide more featureful and flavorful loot rewards to players.
 
-# Getting Started
+# So You Want To Make Cool Loot?
 Whether you are a mod dev looking to spice up your mods drops, a modpack dev looking to add unique progression loot mechanisms, or anyone else, there are some important things to remember as you are constructing and using Lootables tables.
 
-Don't let the below essay overwhelm you. There is an examples page that provides concrete examples and templates for starting your own tables.
+Don't let the below essay overwhelm you. There is an examples page that provides concrete examples and templates for starting your own tables, as well as examples sprinkled throughout most other pages, too.
+
+### Get Right Into It
+[[Lootable Table]]
+
+[[Lootable Pool]]
 
 ## Reward Types
 Lootables goes beyond item rewards. For the most flavorful and interesting tables, make sure to work different loot types into your table. Rare loot could include something like a permanent attribute buff, or long lasting status effect boosts. Maybe even an advancement reward that unlocks recipes, or a new game stage. The choices go on and on, so keep all of the possibilities in mind as you construct your tables.
