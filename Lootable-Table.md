@@ -35,7 +35,7 @@ Some rare loot probability numbers for reference
 ### Example table compositions 
 These tables are set up with probabilities that a particular rarity appears 1 or more times in a roll of 3 choices (pick 1).
 
-**Typical Choices Table** - This pool Will almost always include 1-2 common and uncommon choices, but there is a strong chance (cumulatively about 55%) that a pool of higher rarity will show up.
+**Typical Choices Table** - This pool will almost always include 1-2 common and uncommon choices, but there is a strong chance (cumulatively about 55%) that a pool of higher rarity will show up.
 
 The Legendary pool in this case is about as common as a Wither Skeleton Skull, give or take, so it's relative power level shouldn't be *too* high. For a very powerful choice, I would set the rarity at about 1% and use the Epic Pools for more varied but slightly tamer rewards.
 
