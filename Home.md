@@ -26,6 +26,8 @@ Current reward types include:
 * Custom pool type defined and registered in-code
 * Multiple pools together in one ("AND")
 * One random pool from a sub-collection ("OR")
+* Play a Sound (alongside another reward)
+* Spawn Particles (alongside another reward)
 
 ## Choices and Rolls
 ### Table Layout

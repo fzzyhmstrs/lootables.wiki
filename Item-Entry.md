@@ -57,7 +57,11 @@ false
 ```
 
 </td>
-<td>Determines whether the item is added to the player inventory or scattered on the ground.<br>Default False (supplied to inventory)</td>
+
+<td>
+Optional, default false<br><br>
+When false (default) the item is added to the player inventory, when true the item is scattered on the ground.
+</td>
 </tr>
 </table>
 
