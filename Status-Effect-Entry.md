@@ -156,13 +156,14 @@ This hidden effect can have its own hidden effect, and so on. Probably don't go 
 </table>
 
 ### Examples
-Heal approximately 3 hearts. A good common or uncommon pool!
+15 minutes of water breathing! Heck yeah.
 ```json
 {
-  "type": "lootables:heal",
-  "amount": {
-    "n": 6,
-    "p": 0.5
+  "type": "lootables:status",
+  "status": {
+    "id": "minecraft:water_breathing",
+    "duration": 18000,
+    "ambient": true
   }
 }
 ```
