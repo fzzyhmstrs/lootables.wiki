@@ -57,7 +57,7 @@ When false (default) the items are added to the player inventory, when true the 
 Entry that drops items from one of the Desert Pyramid loot pools. The items will scatter on the ground.
 ```json
 {
-  "type": "lootables:table",
+  "type": "lootables:pool",
   "drop_items": "true",
   "pool": {
     "bonus_rolls": 0.0,
