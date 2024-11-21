@@ -10,6 +10,27 @@ Don't let the below essay overwhelm you. There is an examples page that provides
 
 [[Lootable Pool]]
 
+## Depending on Lootables
+Add the following to your build script to depend on Fzzy Config:
+
+#### Repositories section
+``` Kotlin
+// build.gradle.kts
+
+maven {
+    name = "FzzyMaven"
+    url = uri("https://maven.fzzyhmstrs.me/")
+}
+```
+``` groovy
+// build.gradle
+
+maven {
+    name = "FzzyMaven"
+    url = "https://maven.fzzyhmstrs.me/"
+}
+```
+
 ## Reward Types
 Lootables goes beyond item rewards. For the most flavorful and interesting tables, make sure to work different loot types into your table. Rare loot could include something like a permanent attribute buff, or long lasting status effect boosts. Maybe even an advancement reward that unlocks recipes, or a new game stage. The choices go on and on, so keep all of the possibilities in mind as you construct your tables.
 
