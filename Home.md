@@ -31,6 +31,21 @@ maven {
 }
 ```
 
+#### Dependencies section:
+Version names will be in the form `x.x.x+[mc_version]`, e.g. `0.1.1+1.21.1`. For NeoForge builds, add `+neoforge`.
+
+``` kotlin
+// build.gradle.kts
+
+val lootablesVersion: String by project //define this in your gradle.properties file
+modImplementation("me.fzzyhmstrs:lootables:$lootablesVersion") 
+```
+``` java
+// build.gradle
+
+modImplementation "me.fzzyhmstrs:lootables:${project.lootablesVersion}"
+```
+
 ## Reward Types
 Lootables goes beyond item rewards. For the most flavorful and interesting tables, make sure to work different loot types into your table. Rare loot could include something like a permanent attribute buff, or long lasting status effect boosts. Maybe even an advancement reward that unlocks recipes, or a new game stage. The choices go on and on, so keep all of the possibilities in mind as you construct your tables.
 
