@@ -6,9 +6,9 @@ Whether you are a mod dev looking to spice up your mods drops, a modpack dev loo
 Don't let the below essay overwhelm you. There is an examples page that provides concrete examples and templates for starting your own tables, as well as examples sprinkled throughout most other pages, too.
 
 ### Get Right Into It
-[[Lootable Table]]
-
-[[Lootable Pool]]
+1. [[Lootable Table]]
+2. [[Lootable Pool]]
+3. [[Lootable Api]]
 
 ## Depending on Lootables
 Add the following to your build script to depend on Fzzy Config:
