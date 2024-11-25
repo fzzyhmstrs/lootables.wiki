@@ -16,7 +16,7 @@ Random mode, will supply directly to the inventory of the target(s)
 * `table_id` - Required, the resource location of the table to roll. This will have suggestions/autocomplete based on the loaded set of tables.
 * `rolls` - Optional, the number of pools rolled. Default 1.
 
-* `/lootables choose [target(s)] [table_id] [rolls] [choices]`
+#### `/lootables choose [target(s)] [table_id] [rolls] [choices]`
 Choice mode. Will open the choice tile GUI for the target(s) to make their loot choices
 * `target(s)` - Requitred, a standard player selector
 * `table_id` - Required, the resource location of the table to roll. This will have suggestions/autocomplete based on the loaded set of tables.
