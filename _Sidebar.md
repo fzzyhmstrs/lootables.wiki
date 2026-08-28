@@ -8,6 +8,7 @@
 ### Entries
 * [[Advancement Entry]]
 * [[Attribute Entry]]
+* [[Command Entry]]
 * [[Custom Entry]]
 * [[Experience Entry]]
 * [[Heal Entry]]
